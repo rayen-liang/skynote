@@ -15,7 +15,8 @@
         "src/plugins/banners/styles/banners.css",
         "src/plugins/banners/templates/banner.njk",
         "src/plugins/banners/templates/head.njk"
-      ]
+      ],
+      "order": 10
     },
     "sidebar-controls": {
       "repo": "oleeskild/garden-plugin-sidebar-controls",
@@ -31,7 +32,8 @@
         "src/plugins/sidebar-controls/templates/floating.njk",
         "src/plugins/sidebar-controls/templates/footer.njk",
         "src/plugins/sidebar-controls/templates/head.njk"
-      ]
+      ],
+      "order": 110
     },
     "note-lock": {
       "repo": "koltensaccount/garden-plugin-note-lock",
@@ -67,7 +69,8 @@
         "notePasswords": "{}",
         "excludeLockedFromSearch": true,
         "excludeLockedFromFeed": true
-      }
+      },
+      "order": 70
     },
     "resizable-panes": {
       "repo": "koltensaccount/garden-plugin-resizable-panes",
@@ -93,7 +96,8 @@
         "src/plugins/resizable-panes/tests/browser.test.cjs",
         "src/plugins/resizable-panes/tests/fixtures/page-panel.css",
         "src/plugins/resizable-panes/tests/runtime.test.cjs"
-      ]
+      ],
+      "order": 100
     },
     "related-notes": {
       "repo": "oleeskild/garden-plugin-related-notes",
@@ -107,7 +111,8 @@
         "src/plugins/related-notes/index.js",
         "src/plugins/related-notes/styles/related.scss",
         "src/plugins/related-notes/templates/related.njk"
-      ]
+      ],
+      "order": 90
     },
     "chartjs": {
       "repo": "oleeskild/garden-plugin-chartjs",
@@ -127,7 +132,23 @@
         "src/plugins/chartjs/screenshot.png",
         "src/plugins/chartjs/styles/chartjs.scss",
         "src/plugins/chartjs/test/convert.node-test.js"
-      ]
+      ],
+      "order": 20
+    },
+    "dg-filetree": {
+      "order": 30
+    },
+    "dg-link-preview": {
+      "order": 40
+    },
+    "dg-math": {
+      "order": 50
+    },
+    "dg-search": {
+      "order": 60
+    },
+    "dg-timestamps": {
+      "order": 80
     }
   }
 }
