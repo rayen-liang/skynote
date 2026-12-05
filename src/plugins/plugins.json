@@ -60,7 +60,14 @@
         "src/plugins/note-lock/tests/fixtures/core-link-preview.njk",
         "src/plugins/note-lock/tests/lock-regression.test.cjs",
         "src/plugins/note-lock/tests/preview.test.cjs"
-      ]
+      ],
+      "settings": {
+        "showFileBrowser": true,
+        "defaultPassword": "ray1000101",
+        "notePasswords": "{}",
+        "excludeLockedFromSearch": true,
+        "excludeLockedFromFeed": true
+      }
     },
     "resizable-panes": {
       "repo": "koltensaccount/garden-plugin-resizable-panes",
